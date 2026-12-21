@@ -26,9 +26,15 @@ Early prototype. A short playable demo is in development. Gameplay details are k
 
 Developed in Türkiye by Esra Öztürk (Research Assistant, Mathematician) and a small independent team.
 
+## Supported by
+
+<a href="https://cartesia.ai/startups"><img src="images/cartesia-startups.png" alt="Cartesia Startups" width="430"></a>
+
+Cam Kubbe is a recipient of the **Cartesia Startups Grant**. Character voices are being built with [Cartesia](https://cartesia.ai). #BuildingWithCartesia
+
 ## Partners
 
-We are looking for tool partners for video, 3D, image, voice and AI-driven characters. Partners will be credited in the game and in our dev logs.
+We are looking for more tool partners for video, 3D, image, voice and AI-driven characters. Partners will be credited in the game and in our dev logs.
 
 ---
 
