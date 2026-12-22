@@ -1,0 +1,163 @@
+[
+ {
+  "ad": "leaves_forest_ground",
+  "tur": "doku",
+  "kullanim": "orman zemini",
+  "yazar": "Dario Barresi, Dimitrios Savva",
+  "kaynak": "https://polyhaven.com/a/leaves_forest_ground",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "dry_ground_01",
+  "tur": "doku",
+  "kullanim": "savan zemini",
+  "yazar": "Rob Tuytel",
+  "kaynak": "https://polyhaven.com/a/dry_ground_01",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "dry_ground_rocks",
+  "tur": "doku",
+  "kullanim": "sis çölü zemini",
+  "yazar": "Rob Tuytel",
+  "kaynak": "https://polyhaven.com/a/dry_ground_rocks",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "farm_soil",
+  "tur": "doku",
+  "kullanim": "tarım toprağı",
+  "yazar": "Amal Kumar",
+  "kaynak": "https://polyhaven.com/a/farm_soil",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "brown_mud",
+  "tur": "doku",
+  "kullanim": "bataklık çamuru",
+  "yazar": "Rob Tuytel",
+  "kaynak": "https://polyhaven.com/a/brown_mud",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "coast_sand_01",
+  "tur": "doku",
+  "kullanim": "kumsal ve okyanus tabanı",
+  "yazar": "Rob Tuytel",
+  "kaynak": "https://polyhaven.com/a/coast_sand_01",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "aerial_sand",
+  "tur": "doku",
+  "kullanim": "kubbe dışı çöl",
+  "yazar": "Rob Tuytel",
+  "kaynak": "https://polyhaven.com/a/aerial_sand",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "dirty_concrete",
+  "tur": "doku",
+  "kullanim": "yaşam alanı ve beton",
+  "yazar": "Rob Tuytel",
+  "kaynak": "https://polyhaven.com/a/dirty_concrete",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "palm_tree_bark",
+  "tur": "doku",
+  "kullanim": "tropik ağaç kabuğu",
+  "yazar": "Dimitrios Savva, Rico Cilliers",
+  "kaynak": "https://polyhaven.com/a/palm_tree_bark",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "eucalyptus_bark",
+  "tur": "doku",
+  "kullanim": "savan ağacı kabuğu",
+  "yazar": "Charlotte Baglioni",
+  "kaynak": "https://polyhaven.com/a/eucalyptus_bark",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "fern_02",
+  "tur": "model",
+  "kullanim": "orman eğreltisi",
+  "ucgen": 6232,
+  "yazar": "Rob Tuytel, Rico Cilliers",
+  "kaynak": "https://polyhaven.com/a/fern_02",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "calathea_orbifolia_01",
+  "tur": "model",
+  "kullanim": "orman altı bitkisi",
+  "ucgen": 16688,
+  "yazar": "Rob Tuytel, Rico Cilliers",
+  "kaynak": "https://polyhaven.com/a/calathea_orbifolia_01",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "anthurium_botany_01",
+  "tur": "model",
+  "kullanim": "orman altı bitkisi",
+  "ucgen": 4134,
+  "yazar": "Rob Tuytel, Rico Cilliers",
+  "kaynak": "https://polyhaven.com/a/anthurium_botany_01",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "shrub_03",
+  "tur": "model",
+  "kullanim": "çalı",
+  "ucgen": 16955,
+  "yazar": "Rico Cilliers",
+  "kaynak": "https://polyhaven.com/a/shrub_03",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "shrub_sorrel_01",
+  "tur": "model",
+  "kullanim": "çalı",
+  "ucgen": 3319,
+  "yazar": "Rico Cilliers",
+  "kaynak": "https://polyhaven.com/a/shrub_sorrel_01",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "crystalline_iceplant",
+  "tur": "model",
+  "kullanim": "çöl bitkisi",
+  "ucgen": 23487,
+  "yazar": "James Ray Cock, Jenelle van Heerden",
+  "kaynak": "https://polyhaven.com/a/crystalline_iceplant",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "rock_07",
+  "tur": "model",
+  "kullanim": "kaya",
+  "ucgen": 27830,
+  "yazar": "Jenelle van Heerden",
+  "kaynak": "https://polyhaven.com/a/rock_07",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "rock_09",
+  "tur": "model",
+  "kullanim": "kaya",
+  "ucgen": 23280,
+  "yazar": "Jenelle van Heerden",
+  "kaynak": "https://polyhaven.com/a/rock_09",
+  "lisans": "CC0"
+ },
+ {
+  "ad": "pachira_aquatica_01",
+  "tur": "model",
+  "kullanim": "orman ağacı (küçük)",
+  "ucgen": 76914,
+  "yazar": "Rob Tuytel, Rico Cilliers",
+  "kaynak": "https://polyhaven.com/a/pachira_aquatica_01",
+  "lisans": "CC0"
+ }
+]
