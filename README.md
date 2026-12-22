@@ -1,6 +1,10 @@
 # Cam Kubbe (Glass Dome)
 
 **A science-driven survival game set inside a sealed glass dome.**
+
+**▶ [Play the browser demo](https://saskininteki.github.io/cam-kubbe/play/)** · **🎬 [Watch the gameplay video (82 s)](https://saskininteki.github.io/cam-kubbe/media/glass-dome-demo.mp4)**
+
+*Desktop browser recommended. The first load downloads about 180 MB of 3D assets and can take a minute.*
 Eight fictional crew members, seven biomes, one closed atmosphere: every plant, animal and person inside affects the air everyone breathes.
 
 ![The dome at mid-morning](images/dome-overview.jpg)
@@ -16,11 +20,14 @@ Eight fictional crew members, seven biomes, one closed atmosphere: every plant, 
 |---|---|
 | ![Biomes inside the dome](images/dome-biomes.jpg) | ![Farming terraces and crew](images/dome-farm.jpg) |
 
+| ![Live O₂ / CO₂ simulation](images/demo-live-simulation.jpg) | ![Crew at work on the farm](images/demo-crew-at-work.jpg) |
+|---|---|
+
 *Screenshots are from the current in-development prototype.*
 
 ## Status
 
-Early prototype. A short playable demo is in development. Gameplay details are kept private for now.
+Early prototype. The English browser demo above is a work-in-progress build. Gameplay details beyond the demo are kept private for now.
 
 ## Team
 
