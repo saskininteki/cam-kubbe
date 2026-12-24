@@ -3,7 +3,7 @@
 | Parça | Sürüm | Lisans | Ne için | Ticari kullanım |
 |---|---|---|---|---|
 | three (Three.js) | 0.187.0 | MIT | 3B çizim; Sky, OrbitControls, CSS2DRenderer eklentileri | Serbest; lisans metni korunmalı |
-| @dgreenheck/ez-tree | 1.1.0 | MIT (paket ve depo) | Ağaç ve çalı üretimi | Serbest. **Kontrol edilecek:** paketin içindeki kabuk ve yaprak dokularının asıl kaynağı (kamu malı CC0 olabilir; yayından önce depodaki geçmişten doğrulanacak) |
+| @dgreenheck/ez-tree | 1.1.0 | MIT (paket ve depo) | Ağaç ve çalı üretimi | Serbest. Paketin içindeki kabuk ve yaprak resimlerinin kaynağı ve lisansı belirtilmemiş (depoda soru 30, 23 Aralık 2026'da açık). Bu yüzden **hiçbiri oyuna girmez**: derleme onları çıkarır; yapraklar `araclar/yaprak-ciz.py` ile çizildi, kabuk Poly Haven eucalyptus_bark (CC0) |
 | esbuild | 0.28.2 | MIT | Kodu tek dosyada paketlemek (yalnız geliştirme aracı, oyuna girmez) | — |
 
 SIMOC kodu kullanılmadı; yalnız referans olarak incelendi (`danisma/SIMOC-referans/`).
@@ -40,6 +40,8 @@ Her birinin md5'i indirirken doğrulandı. Kaynak listesi: `varliklar/kaynaklar.
 
 ## Ekip karakterleri
 - `karakterler/*.vrm`: projenin kendi VRoid Studio modelleri (Ada, Bora, Cem, Deniz, Ece, Fırat, Gül, Hakan), VRM 1.0 olarak dışa aktarıldı. Karakterler kurgusaldır. VRM içindeki izin ayarı: yeniden dağıtım yasak, değiştirme yasak, atıf gerekli.
+- `varliklar/hafif/doku` ve `varliklar/hafif/model`: Poly Haven (CC0) dokularının ve modellerinin `araclar/hafiflet.py` ile küçültülmüş kopyaları (JPG → AVIF).
+- `karakterler/hafif/*.vrm` ve `varliklar/hayvan/hafif/yilan.glb`: aynı modellerin `araclar/hafiflet.py` ile küçültülmüş kopyaları (dokular WebP; yılanda kullanılmayan animasyonlar çıkarıldı). Yılanın yazarı ve lisansı değişmez: animalanimator, CC BY 4.0.
 - @pixiv/three-vrm 3.6.1: MIT lisanslı. VRM modellerini Three.js sahnesine yüklemek için kullanılıyor.
 
 
@@ -69,3 +71,4 @@ Artık kullanılmayan poly.pizza modelleri (domuz, balık, resif balıkları, me
 
 Keçi (21 Aralık 2026): "Goat" — GerardoA400, CC BY 4.0, https://sketchfab.com/3d-models/5d7431517b634f4e9e8c0f3729cd9c59 (sadeleştirildi). Geyik modeli artık kullanılmıyor.
 Yılan (21 Aralık 2026): "Black Mamba - Rigged Snake, 6 Science Anims" — Animal Animator (animalanimator), CC BY 4.0, https://sketchfab.com/3d-models/7427c67d7c954cb3a05c0830a8de8da6 (sadeleştirildi, renk tonu koyulaştırıldı). Quaternius yılanı ve geyik artık sahnede kullanılmıyor.
+

@@ -1,14 +1,29 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cam Kubbe — Bitki ve hayvan kartları</title>
-<style>
+<meta name="description" content="Cards for the plants and animals in the Glass Dome simulation, with data and sources.">
+<link rel="canonical" href="https://saskininteki.github.io/cam-kubbe/play/kartlar.html">
+<link rel="icon" href="/cam-kubbe/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Glass Dome">
+<meta property="og:title" content="Glass Dome: plant and animal cards">
+<meta property="og:description" content="Cards for the plants and animals in the Glass Dome simulation, with data and sources.">
+<meta property="og:url" content="https://saskininteki.github.io/cam-kubbe/play/kartlar.html">
+<meta property="og:image" content="https://saskininteki.github.io/cam-kubbe/images/web/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A glass dome in the desert with a forest, an ocean and a farm inside">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<style>.evLink{color:#8fd3a0}
 :root{color-scheme:dark;--z:#11161b;--k:#1a2129;--c:#2a333d;--y:#e6e2d6;--s:#9aa5ae}
 body{margin:0;background:var(--z);color:var(--y);font:14px/1.5 system-ui,"Segoe UI",sans-serif}
 header.ust{position:sticky;top:0;background:#11161bee;backdrop-filter:blur(6px);padding:12px 20px;border-bottom:1px solid var(--c);display:flex;gap:12px;flex-wrap:wrap;align-items:center;z-index:2}
 header.ust h1{font-size:18px;margin:0 12px 0 0}#sayac{color:var(--s);font-size:13px}
 input,select{background:var(--k);color:var(--y);border:1px solid var(--c);border-radius:6px;padding:6px 10px;font:inherit}
 main{padding:16px 20px;max-width:1500px;margin:auto}h2{font-size:16px;color:var(--s);text-transform:uppercase;letter-spacing:.08em;margin:22px 0 10px}
-.izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:14px}
 .kart{background:var(--k);border:1px solid var(--c);border-radius:10px;padding:14px 16px;scroll-margin-top:70px}.kart:target{outline:2px solid #8fd3a0}
 .kart h3{margin:6px 0 0;font-size:16px}.kart i{color:var(--s)}.kart p{margin:8px 0}
 .rozet{display:inline-block;font-size:11px;padding:1px 8px;border-radius:99px;background:#3a4450;margin-right:6px;color:#fff}.rozet.hay{background:#5a4a6a}.rozet.temsili{background:#6a5a30}
@@ -17,9 +32,10 @@ table{border-collapse:collapse;width:100%;margin-top:8px;font-size:12.5px}th{tex
 abbr.b{text-decoration:none;font-size:11px;padding:0 4px;border-radius:4px;background:#2f3a44;color:#cfd8df;cursor:help}abbr.bB{background:#2f5a3a}abbr.bT{background:#6a5a30}abbr.bÇ{background:#4a3a5a}
 .aciklama{color:var(--s);font-size:12.5px;max-width:900px}
 </style></head><body data-en-doc-title="Glass Dome — Plant and animal cards">
-<header class="ust"><h1 data-en="Glass Dome · Expert cards">Cam Kubbe · Uzman kartları</h1><input id="ara" placeholder="Ara: ad, Latince ad, aile…" data-en-placeholder="Search: name, Latin name, family…" size="28"><select id="biyomSec"></select><span id="sayac"></span></header>
+<header class="ust"><a class="evLink" href="../" data-en="Home">Ana sayfa</a><h1 data-en="Glass Dome · Expert cards">Cam Kubbe · Uzman kartları</h1><input id="ara" aria-label="Search / Ara" placeholder="Ara: ad, Latince ad, aile…" data-en-placeholder="Search: name, Latin name, family…" size="28"><select id="biyomSec" aria-label="Biome / Biyom"></select><span id="sayac"></span></header>
 <main>
 <p class="aciklama" data-en-html="Flags: &lt;abbr class=&quot;b bB&quot;&gt;D&lt;/abbr&gt; dome record · &lt;abbr class=&quot;b&quot;&gt;M&lt;/abbr&gt; measured in another experiment · &lt;abbr class=&quot;b&quot;&gt;L&lt;/abbr&gt; literature · &lt;abbr class=&quot;b bT&quot;&gt;R&lt;/abbr&gt; representative (presence of the species in the dome not confirmed) · &lt;abbr class=&quot;b bÇ&quot;&gt;I&lt;/abbr&gt; our inference. The dome is fictional; it is inspired by the published data of a real 1991 closed-ecosystem experiment. Full source list: KAYNAKLAR-A-Z.md.">Bayraklar: <abbr class="b bB">B</abbr> kubbe kaydı · <abbr class="b">Ö</abbr> başka deneyde ölçüm · <abbr class="b">L</abbr> literatür · <abbr class="b bT">T</abbr> temsilî (türün kubbede bulunduğu doğrulanmadı) · <abbr class="b bÇ">Ç</abbr> bizim çıkarımımız. Kubbe bir kurgu; gerçek bir 1991 kapalı ekosistem deneyinin yayımlanmış verilerinden esinlenir. Tam kaynak listesi: KAYNAKLAR-A-Z.md.</p>
 <h2 data-en="Plants">Bitkiler</h2><section class="izgara" id="bitkiler"></section>
 <h2 data-en="Animals and other organisms">Hayvanlar ve diğer canlılar</h2><section class="izgara" id="hayvanlar"></section>
-</main><script src="kartlar-bundle.js"></script></body></html>
+</main><script src="kartlar-bundle.js?v=1c4692d7d6"></script><script>if(document.documentElement.lang==='tr')document.querySelectorAll('.evLink').forEach(function(a){a.href='../tr/'});</script>
+</body></html>

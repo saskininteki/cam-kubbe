@@ -2,9 +2,9 @@
 
 **A science-driven survival game set inside a sealed glass dome.**
 
-**▶ [Play the browser demo](https://saskininteki.github.io/cam-kubbe/play/)** · **🎬 [Watch the gameplay video (82 s)](https://saskininteki.github.io/cam-kubbe/media/glass-dome-demo.mp4)**
+**[Website](https://saskininteki.github.io/cam-kubbe/)** · **▶ [Play the browser demo](https://saskininteki.github.io/cam-kubbe/play/)** · **🎬 [Watch the gameplay video (82 s)](https://saskininteki.github.io/cam-kubbe/media/glass-dome-demo.mp4)**
 
-*Desktop browser recommended. The first load downloads about 180 MB of 3D assets and can take a minute.*
+*Desktop browser recommended. The first load downloads about 40 MB of 3D assets.*
 Eight fictional crew members, seven biomes, one closed atmosphere: every plant, animal and person inside affects the air everyone breathes.
 
 ![The dome at mid-morning](images/dome-overview.jpg)

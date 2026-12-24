@@ -1,0 +1,15 @@
+# Glass Dome (Cam Kubbe)
+
+> A science-driven 3D survival game set inside a sealed glass dome: eight fictional crew members, seven biomes and one closed atmosphere. An early prototype with a free browser demo in English and Turkish.
+
+The plant and atmosphere model is fitted to published data from real closed-ecosystem experiments. The setting and characters are fictional, and the project is not affiliated with any real research facility. Developed in Türkiye by Esra Öztürk and a small independent team. All rights reserved.
+
+## Pages
+
+- [Home](https://saskininteki.github.io/cam-kubbe/): overview, screenshots, video and questions
+- [Ana sayfa](https://saskininteki.github.io/cam-kubbe/tr/): the same overview in Turkish
+- [Browser demo](https://saskininteki.github.io/cam-kubbe/play/): desktop recommended, first load about 40 MB
+- [Species cards](https://saskininteki.github.io/cam-kubbe/play/kartlar.html): plants and animals in the dome
+- [Credits](https://saskininteki.github.io/cam-kubbe/play/jenerik.html): third-party models, textures and software
+- [Privacy](https://saskininteki.github.io/cam-kubbe/privacy.html)
+- [Terms of use](https://saskininteki.github.io/cam-kubbe/terms.html)

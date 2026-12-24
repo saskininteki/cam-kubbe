@@ -1,7 +1,24 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><title>Cam Kubbe — Emeği geçenler</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The people, 3D models, textures and software behind Glass Dome, with their licences.">
+<link rel="canonical" href="https://saskininteki.github.io/cam-kubbe/play/jenerik.html">
+<link rel="icon" href="/cam-kubbe/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#111111">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Glass Dome">
+<meta property="og:title" content="Glass Dome: credits">
+<meta property="og:description" content="The people, 3D models, textures and software behind Glass Dome, with their licences.">
+<meta property="og:url" content="https://saskininteki.github.io/cam-kubbe/play/jenerik.html">
+<meta property="og:image" content="https://saskininteki.github.io/cam-kubbe/images/web/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A glass dome in the desert with a forest, an ocean and a farm inside">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
 <style>body{font:15px/1.6 system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#1d2a22;background:#f4f1ea}h1{font-size:26px}h2{font-size:17px;margin-top:28px;border-bottom:1px solid #cfc8b8}li{margin:3px 0}a{color:#2d6a4f}small{color:#666}</style></head>
 <body data-en-doc-title="Glass Dome — Credits">
+<p><a class="evLink" href="../" data-en="Home">Ana sayfa</a></p>
 <h1 data-en="Credits">Emeği geçenler</h1>
 <p data-en="Glass Dome is a fictional closed-ecosystem simulation. It uses the openly licensed works below; we thank each of their authors.">Cam Kubbe kurgusal bir kapalı ekosistem simülasyonudur. Aşağıdaki açık lisanslı çalışmaları kullanır; her birinin yazarına teşekkür ederiz.</p>
 
@@ -35,11 +52,12 @@
 <h2 data-en="Software">Yazılım</h2>
 <ul><li>three.js (MIT), @pixiv/three-vrm (MIT), @dgreenheck/ez-tree</li></ul>
 
-<p><small data-en="Detailed list: LISANSLAR.md">Ayrıntılı liste: LISANSLAR.md</small></p>
+<p><a href="lisanslar.txt" data-en="Software licence texts">Yazılım lisans metinleri</a></p>
 <script>/* dil: oyunla aynı seçim (src/dil.js); ?lang=tr|en, yoksa son seçim, yoksa İngilizce */
 (function(){var d='en';try{var q=new URLSearchParams(location.search).get('lang');var s=localStorage.getItem('camKubbeDil');d=q==='tr'||q==='en'?q:(s==='tr'||s==='en'?s:'en');}catch(e){}
 document.documentElement.lang=d;if(d==='tr')return;
 document.querySelectorAll('[data-en]').forEach(function(e){e.textContent=e.dataset.en});
 document.querySelectorAll('[data-en-html]').forEach(function(e){e.innerHTML=e.dataset.enHtml});
 document.title=document.body.dataset.enDocTitle;})();</script>
+<script>if(document.documentElement.lang==='tr')document.querySelectorAll('.evLink').forEach(function(a){a.href='../tr/'});</script>
 </body></html>
